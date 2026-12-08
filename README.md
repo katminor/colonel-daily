@@ -43,8 +43,8 @@ Changing the office when there already is one asks first. The bot's chat message
 When someone joins under a Zoom name the roster doesn't recognize (not a note taker), the bot sends them a **private**
 message asking for their first and last name.
 
-- A first name is enough when it can only be one person ("Heather").
-- A name that fits several people (Sam / Samuel, Kat / Katie, Jess / Jesse, Nick) gets "Did you mean X or Y?".
+- A first name is enough when it can only be one person ("Yolanda").
+- A name that fits several people (Dan / Daniel, Cat / Catherine, Shan / Shane, Peter R / Peter B) gets "Did you mean X or Y?".
 - Anything else, or "the office", gets the "I don't recognize that name" message and they can retype it.
 - Zoom's web mode (which the bot needs for screen sharing and captions) does not tell Attendee who a message was sent to, so a
   private answer looks like public chat. The bot therefore listens to **anything someone it asked sends**: a recognized name
